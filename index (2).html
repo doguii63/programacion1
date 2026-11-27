@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Programación I — Final | Sitio de estudio</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="btnMenu" class="hamb" aria-label="Menú">☰</button>
+  <div class="brand">
+    <span class="logo">{ }</span>
+    <div>
+      <h1>Programación I <small>· Preparación de FINAL</small></h1>
+      <p class="sub">Programación Modular · Estructuras de Datos · Punteros · Recursividad · Ordenación y Búsqueda · Archivos · Listas, Pilas y Colas</p>
+    </div>
+  </div>
+  <div class="searchbox">
+    <input id="txtBuscar" type="search" placeholder="Buscar en toda la teoría…  (ej: puntero, pivote, EOF)">
+    <span class="hint" id="contadorBusqueda"></span>
+  </div>
+</header>
+
+<div class="layout">
+  <nav id="sidebar" class="sidebar">
+    <div class="sidebar-head">TEMAS DEL FINAL</div>
+    <ul id="menuTemas"></ul>
+    <div class="progreso-card">
+      <h4>Mi progreso</h4>
+      <div class="barra"><div class="relleno" id="barraProgreso"></div></div>
+      <p id="textoProgreso">0 de 0 temas vistos</p>
+      <button id="btnReset" class="btn-mini">Reiniciar progreso</button>
+    </div>
+  </nav>
+
+  <main id="contenido"></main>
+</div>
+
+<footer>Material de estudio basado en los Trabajos Prácticos de Programación I (FCEyN – UNLPam, Dr. Oscar Testa)
+y en las diapositivas Pitch enlazadas en <em>“resumen programacion 1”</em>. Uso personal de estudio.</footer>
+
+<script src="parte1.js"></script>
+<script src="parte2.js"></script>
+<script src="app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
